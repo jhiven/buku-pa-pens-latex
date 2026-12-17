@@ -109,20 +109,22 @@
 
 \ifshowdaftargambar
   \ifshowforceoddpage\cleartooddpage\else\clearpage\fi
+  \phantomsection
+  \addcontentsline{toc}{chapter}{DAFTAR GAMBAR}
   \begingroup
   \renewcommand*{\addvspace}[1]{}
   \listoffigures
   \endgroup
-  \addcontentsline{toc}{chapter}{DAFTAR GAMBAR}
 \fi
 
 \ifshowdaftartabel
   \ifshowforceoddpage\cleartooddpage\else\clearpage\fi
+  \phantomsection
+  \addcontentsline{toc}{chapter}{DAFTAR TABEL}
   \begingroup
   \renewcommand*{\addvspace}[1]{}
   \listoftables
   \endgroup
-  \addcontentsline{toc}{chapter}{DAFTAR TABEL}
 \fi
 
 % ── Isi Utama: penomoran Arab dimulai dari 1 ─────────────────
@@ -139,6 +141,7 @@
 
 % Daftar Pustaka
 \ifshowforceoddpage\cleartooddpage\else\clearpage\fi
+\phantomsection
 \addcontentsline{toc}{chapter}{DAFTAR PUSTAKA}
 \renewcommand{\bibname}{DAFTAR PUSTAKA}
 \bibliographystyle{refs/IEEEtranN}

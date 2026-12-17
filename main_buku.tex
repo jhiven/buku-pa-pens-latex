@@ -70,18 +70,20 @@
 \tableofcontents
 
 \cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{DAFTAR GAMBAR}
 \begingroup
 \renewcommand*{\addvspace}[1]{}
 \listoffigures
 \endgroup
-\addcontentsline{toc}{chapter}{DAFTAR GAMBAR}
 
 \cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{DAFTAR TABEL}
 \begingroup
 \renewcommand*{\addvspace}[1]{}
 \listoftables
 \endgroup
-\addcontentsline{toc}{chapter}{DAFTAR TABEL}
 
 % ── Isi Utama (penomoran Arab dimulai dari 1) ─────────────────
 \cleardoublepage
@@ -98,6 +100,7 @@
 
 % ── Daftar Pustaka ───────────────────────────────────────────
 \cleardoublepage
+\phantomsection
 \addcontentsline{toc}{chapter}{DAFTAR PUSTAKA}
 \renewcommand{\bibname}{DAFTAR PUSTAKA}
 \bibliographystyle{refs/IEEEtranN}
